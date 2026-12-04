@@ -162,7 +162,7 @@ def calculate(order: Order) -> Receipt:
         discount = subtotal * PROMOS[order.promo] // 100
     after_discount = subtotal - discount
     delivery = order.delivery
-    if order.promo == "FREESHIP" or after_discount >= FREE_DELIVERY_FROM:
+    if order.promo == "FREESHIP" or after_discount > FREE_DELIVERY_FROM:
         delivery = 0
     return Receipt(
         order.items, subtotal, order.promo, discount, delivery, after_discount + delivery
