@@ -1,0 +1,10 @@
+# Конфигурация gitleaks: стандартные правила плюс одно своё правило
+# для учебной проверки сканера. Настоящих секретов в репозитории нет.
+[extend]
+useDefault = true
+
+[[rules]]
+id = "ci-demo-fake-key"
+description = "Учебный фальшивый ключ CI_DEMO_SECRET_* (только для демонстрации сканера)"
+regex = '''CI_DEMO_SECRET_[A-Za-z0-9]{24}'''
+keywords = ["ci_demo_secret_"]
