@@ -102,3 +102,12 @@ python -m unittest discover -s tests -v
 
 Линтер использует кэш pip, тестам зависимости не нужны. Подробности — в
 [`docs/ci.md`](docs/ci.md).
+
+| Сценарий | Запуск | Время |
+|---|---|---|
+| зелёный `main` | [run 47356098530](https://github.com/koborochka/order-calculator-ci/actions/runs/47356098530) | 22 с |
+| красный: сломан тест | [run 47356129264](https://github.com/koborochka/order-calculator-ci/actions/runs/47356129264) | 22 с |
+| зелёный после исправления | [run 47356304983](https://github.com/koborochka/order-calculator-ci/actions/runs/47356304983) | 30 с |
+| красный: найден секрет | [run 47356661828](https://github.com/koborochka/order-calculator-ci/actions/runs/47356661828) | 24 с |
+| зелёный после удаления секрета | [run 47356823487](https://github.com/koborochka/order-calculator-ci/actions/runs/47356823487) | 25 с |
+| запуск на `pull_request` | [run 47357088576](https://github.com/koborochka/order-calculator-ci/actions/runs/47357088576) | 29 с |
